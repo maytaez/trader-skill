@@ -41,6 +41,6 @@
   },
   {
     "gitUrl": "https://github.com/maytaez/trader-skill",
-    "path": "trader-broker"
+    "path": "amazon/skills/trader-broker"
   }
 ]
