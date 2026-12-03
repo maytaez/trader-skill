@@ -1,0 +1,46 @@
+[
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-copycat"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-news"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-budget"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-pelosi"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-analyst"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-screener"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-risk"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-tax"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-alerts"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-rebalance"
+  },
+  {
+    "gitUrl": "https://github.com/maytaez/trader-skill",
+    "path": "trader-broker"
+  }
+]
